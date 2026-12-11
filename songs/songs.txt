@@ -1,9 +1,12 @@
+brick_by_boring_brick.mp3
 dance_dance.mp3
+emergency.mp3
 holiday.mp3
 my_hero.mp3
 roommates.mp3
 starlight.mp3
 thank_you_for_the_venom.mp3
 the_less_i_know_the_better.mp3
+the_take_over_the_breaks_over.mp3
 this_fffire.mp3
 what_you_know.mp3
